@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f7fb;
+}
+
+/* Page container */
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Card UI */
+
+.card-ui {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  margin-bottom: 25px;
+}
+
+/* Title */
+
+.page-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+/* Buttons */
+
+.btn-main {
+  background: #14b8a6;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  margin: 8px;
+  transition: 0.3s;
+}
+
+.btn-main:hover {
+  background: #0f9f90;
+}
+
+/* Section titles */
+
+.section-title {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+/* Cards inside dashboard */
+
+.data-card {
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 12px;
+  background: #fafafa;
+}
+body{
+  font-family: 'Poppins', sans-serif;
+  background:#f6f8fb;
+}
+.text-gradient {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientAnimation 3s ease infinite;
+}
+
+@keyframes gradientAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.menu-item {
+  position: relative;
+}
+
+.lang-submenu {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  min-width: 80px;
+  z-index: 100;
+}
+
+.menu-item:hover .lang-submenu {
+  display: block !important;
+}
+
+.lang-option {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.lang-option:hover {
+  background: #f0f0f0;
+}
